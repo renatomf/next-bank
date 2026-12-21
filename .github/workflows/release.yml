@@ -46,7 +46,7 @@ jobs:
           case "$API_URL" in https://*) ;; *) echo "API_URL must be set and use https"; exit 1 ;; esac
           [ "$HAS_KEYSTORE" = true ] || { echo "Signing secrets missing in the release environment"; exit 1; }
           [ "$HAS_SENTRY" = true ] || { echo "SENTRY_DSN_APP missing in the release environment"; exit 1; }
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: 3.47.5
           channel: stable
